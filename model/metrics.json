@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.8398,
+  "model": "VGG16",
+  "dataset": "Cassava Leaf Disease",
+  "training_date": "2024"
+}
