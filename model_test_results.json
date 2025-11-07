@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.16,
+  "total_tests": 25,
+  "model_info": {
+    "input_shape": "(None, 224, 224, 3)",
+    "output_shape": "(None, 5)",
+    "total_layers": 7
+  },
+  "test_results": [
+    {
+      "file": "bacterial_blight_10172582.jpg",
+      "folder": "bacterial_blight",
+      "true_label": "bacterial_blight",
+      "predicted_label": "daun_sehat",
+      "confidence": 0.6844434142112732,
+      "correct": 
